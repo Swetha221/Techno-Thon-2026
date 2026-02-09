@@ -1,0 +1,12 @@
+azure-ai-formrecognizer
+azure-cognitiveservices-vision-computervision
+azure-storage-blob
+azure-identity
+azure-keyvault-secrets
+azure-cosmos
+openai
+pyodbc
+Flask
+requests
+python-dotenv
+gunicorn
